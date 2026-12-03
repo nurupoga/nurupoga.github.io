@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:03:36.003Z",
+  "generatedAt": "2026-12-03T09:42:52.413Z",
   "providers": [
     {
       "id": "google-ai-studio",
@@ -90,7 +90,11 @@
       "status": "verified",
       "sources": [
         "https://ai.google.dev/gemini-api/terms"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "openrouter",
@@ -175,7 +179,11 @@
       "status": "verified",
       "sources": [
         "https://openrouter.ai/docs/features/privacy-and-logging"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "groq",
@@ -263,7 +271,11 @@
       "status": "verified",
       "sources": [
         "https://console.groq.com/docs/rate-limits"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "zai",
@@ -352,7 +364,11 @@
       "sources": [
         "https://z.ai/",
         "https://x.com/akkytech1/status/（2026-12-02）"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "cloudflare-workers-ai",
@@ -440,7 +456,11 @@
       "status": "verified",
       "sources": [
         "https://developers.cloudflare.com/workers-ai/platform/pricing/"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "kilo-gateway",
@@ -527,7 +547,11 @@
       "status": "reported",
       "sources": [
         "https://github.com/AnganSamadder/openkilo"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "ovh-ai-endpoints",
@@ -615,7 +639,11 @@
       "status": "reported",
       "sources": [
         "https://endpoints.ai.cloud.ovh.net/"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "nvidia-nim",
@@ -702,7 +730,11 @@
       "status": "reported",
       "sources": [
         "https://build.nvidia.com/"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "cohere",
@@ -789,7 +821,11 @@
       "status": "verified",
       "sources": [
         "https://cohere.com/pricing"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "cerebras",
@@ -875,7 +911,11 @@
       "status": "reported",
       "sources": [
         "https://cloud.cerebras.ai/"
-      ]
+      ],
+      "capabilities": {
+        "coding": "yes",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "sambanova",
@@ -961,7 +1001,11 @@
       "status": "reported",
       "sources": [
         "https://cloud.sambanova.ai/"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "scaleway",
@@ -1048,7 +1092,11 @@
       "status": "reported",
       "sources": [
         "https://www.scaleway.com/en/docs/generative-apis/"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "vercel-ai-gateway",
@@ -1133,7 +1181,11 @@
       "status": "reported",
       "sources": [
         "https://vercel.com/docs/ai-gateway"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "fireworks",
@@ -1220,7 +1272,11 @@
       "status": "reported",
       "sources": [
         "https://fireworks.ai/pricing"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "qwen-dashscope",
@@ -1307,7 +1363,11 @@
       "status": "reported",
       "sources": [
         "https://www.alibabacloud.com/help/en/model-studio/"
-      ]
+      ],
+      "capabilities": {
+        "coding": "yes",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "siliconflow",
@@ -1394,7 +1454,11 @@
       "status": "reported",
       "sources": [
         "https://siliconflow.cn/pricing"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "novita",
@@ -1481,7 +1545,11 @@
       "status": "reported",
       "sources": [
         "https://novita.ai/pricing"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "hyperbolic",
@@ -1568,7 +1636,11 @@
       "status": "reported",
       "sources": [
         "https://hyperbolic.xyz/pricing"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "pollinations",
@@ -1654,7 +1726,11 @@
       "status": "reported",
       "sources": [
         "https://github.com/pollinations/pollinations"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "packet-token-factory",
@@ -1741,7 +1817,11 @@
       "status": "reported",
       "sources": [
         "https://x.com/kukukila0/status/（2026-12-01）"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "token-harbor",
@@ -1826,7 +1906,11 @@
       "status": "reported",
       "sources": [
         "https://x.com/yotaxxwv/status/（2026-12-02）"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "opencode-zen",
@@ -1924,7 +2008,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://opencode.ai/docs/zen/"
-      ]
+      ],
+      "capabilities": {
+        "coding": "yes",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "ai-horde",
@@ -2018,7 +2106,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/Haidra-Org/AI-Horde"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "modelscope",
@@ -2112,7 +2204,11 @@
       "sources": [
         "https://modelscope.cn/docs/model-service/API-Inference/limits",
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "llm7",
@@ -2205,7 +2301,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/mnfst/awesome-free-llm-apis"
-      ]
+      ],
+      "capabilities": {
+        "coding": "yes",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "nous-portal",
@@ -2297,7 +2397,11 @@
       "sources": [
         "https://github.com/OpenFree-LLM/awesome-freellm-apis",
         "https://free-llm.com/provider/nous-portal"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "requesty",
@@ -2390,7 +2494,11 @@
       "sources": [
         "https://www.requesty.ai/pricing",
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "deepinfra",
@@ -2483,7 +2591,11 @@
       "sources": [
         "https://docs.deepinfra.com/apis/completions",
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "deepseek",
@@ -2575,7 +2687,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://api-docs.deepseek.com/quick_start/pricing"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "baseten",
@@ -2667,7 +2783,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "nscale",
@@ -2758,7 +2878,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "typhoon",
@@ -2850,7 +2974,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "sea-lion",
@@ -2942,14 +3070,18 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "plamo",
-      "name": "PLaMo API",
+      "name": "PLaMo API (Preferred Networks)",
       "vendor": "Preferred Networks",
-      "homepage": "https://www.preferredai.jp/",
-      "keyUrl": "https://api.preferredai.jp/",
+      "homepage": "https://plamo.preferredai.jp/",
+      "keyUrl": "https://console.platform.preferredai.jp/",
       "endpoints": {
         "openai": "https://api.platform.preferredai.jp/v1"
       },
@@ -2957,84 +3089,67 @@
         "type": "ongoing",
         "cardRequired": false,
         "phoneRequired": false,
-        "quota": "Free プランは PLaMo 3.0/3.1 Prime が 0円/トークン。20 req/min（テナント単位）。fin-beta は 50 req/24h",
+        "quota": "Freeプラン: 0円。plamo-3.1-prime 利用可（RPM等の制限あり。2027-02-01からTPM/RPD/TPD上限追加予定）",
         "models": [
-          "plamo-3.0-prime",
           "plamo-3.1-prime",
-          "plamo-3.0-fin-beta"
+          "plamo-3.0-prime",
+          "plamo-3.0-fin-beta",
+          "plamo-3.0-translate"
         ]
       },
       "terms": {
         "commercial": "conditional",
         "trainsOnFreeTier": true,
         "shareAllowed": "unknown",
-        "notes": "日本国内の個人または日本法人・18歳以上限定。Free プランはプロンプト/出力を保存し学習に利用（ZDR 非適用、個人情報投入禁止）。有料プランは学習しない。",
+        "notes": "Freeプランは入力/出力を学習に利用し、個人情報入力不可。Standard以上でZDR寄り/学習利用なし。確認日現在の公式情報。",
         "links": [
-          "https://docs.preferredai.jp/"
+          "https://plamo.preferredai.jp/api",
+          "https://docs.dev.plamo.preferredai.jp/ja/pricing",
+          "https://docs.dev.plamo.preferredai.jp/ja/limit"
         ],
         "access": {
-          "apiAllowed": "unknown",
-          "externalClient": "unknown",
+          "apiAllowed": true,
+          "externalClient": "yes",
           "proxyAllowed": "unknown",
           "resaleAllowed": false,
-          "automationAllowed": "unknown",
-          "sensitiveData": "unknown"
+          "automationAllowed": true,
+          "sensitiveData": "prohibited"
         },
         "toolPolicy": {
-          "mode": "unknown",
+          "mode": "any-tool",
           "allowedTools": [],
-          "notes": "公式規約の該当条項を確認できていない（未確認）。"
+          "notes": "OpenAI互換API。Freeプランは学習利用あり・個人情報入力不可。"
         },
         "claims": [
           {
-            "field": "access.apiAllowed",
-            "value": "unknown",
-            "url": "https://www.preferredai.jp/",
-            "quote": "公式規約の該当条項を確認できていない（2026-12-03時点の未確認項目）。"
+            "field": "endpoints.openai",
+            "value": "https://api.platform.preferredai.jp/v1",
+            "url": "https://docs.dev.plamo.preferredai.jp/ja/getting-started",
+            "quote": "base_url=\"https://api.platform.preferredai.jp/v1\""
+          },
+          {
+            "field": "terms.trainsOnFreeTier",
+            "value": true,
+            "url": "https://docs.dev.plamo.preferredai.jp/ja/pricing",
+            "quote": "Freeプランは、すべての機能で入力と出力を保存し、学習に利用します。"
           },
           {
             "field": "access.externalClient",
-            "value": "unknown",
-            "url": "https://www.preferredai.jp/",
-            "quote": "公式規約の該当条項を確認できていない（2026-12-03時点の未確認項目）。"
-          },
-          {
-            "field": "access.proxyAllowed",
-            "value": "unknown",
-            "url": "https://www.preferredai.jp/",
-            "quote": "公式規約の該当条項を確認できていない（2026-12-03時点の未確認項目）。"
-          },
-          {
-            "field": "access.resaleAllowed",
-            "value": false,
-            "url": "https://www.preferredai.jp/",
-            "quote": "公式規約の該当条項を確認できていない（2026-12-03時点の未確認項目）。"
-          },
-          {
-            "field": "access.automationAllowed",
-            "value": "unknown",
-            "url": "https://www.preferredai.jp/",
-            "quote": "公式規約の該当条項を確認できていない（2026-12-03時点の未確認項目）。"
-          },
-          {
-            "field": "access.sensitiveData",
-            "value": "unknown",
-            "url": "https://www.preferredai.jp/",
-            "quote": "公式規約の該当条項を確認できていない（2026-12-03時点の未確認項目）。"
-          },
-          {
-            "field": "toolPolicy.mode",
-            "value": "unknown",
-            "url": "https://www.preferredai.jp/",
-            "quote": "公式規約の該当条項を確認できていない（2026-12-03時点の未確認項目）。"
+            "value": "yes",
+            "url": "https://docs.dev.plamo.preferredai.jp/ja/getting-started",
+            "quote": "PLaMo APIは、langchain-openaiライブラリとのおおよその互換性があるため、このライブラリを利用できます。"
           }
         ]
       },
-      "status": "reported",
+      "status": "verified",
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "partial",
+        "japanese": "yes"
+      }
     },
     {
       "id": "inception",
@@ -3126,7 +3241,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "regolo",
@@ -3219,7 +3338,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "chutes",
@@ -3310,7 +3433,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/OpenFree-LLM/awesome-freellm-apis"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "glhf-chat",
@@ -3401,7 +3528,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/OpenFree-LLM/awesome-freellm-apis"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "aihubmix",
@@ -3493,7 +3624,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://free-llm.com/provider/aihubmix"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "orcarouter",
@@ -3585,7 +3720,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://free-llm.com/provider/orcarouter"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "runcrate",
@@ -3678,7 +3817,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/mnfst/awesome-free-llm-apis"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "axforge",
@@ -3772,7 +3915,11 @@
       "sources": [
         "https://github.com/mnfst/awesome-free-llm-apis",
         "https://free-llm.com/provider/axforge"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "gonka-broker",
@@ -3864,7 +4011,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/mnfst/awesome-free-llm-apis"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "aion-labs",
@@ -3956,7 +4107,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "meganova",
@@ -4048,7 +4203,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "bytez",
@@ -4139,7 +4298,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "liquid-ai",
@@ -4232,7 +4395,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "volcengine-ark",
@@ -4324,7 +4491,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://free-llm.com/provider/volcengine-ark"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "sarvam-ai",
@@ -4415,7 +4586,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "synap",
@@ -4506,7 +4681,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "yes",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "agnes-ai",
@@ -4597,7 +4776,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/OpenFree-LLM/awesome-freellm-apis"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "tencent-tokenhub",
@@ -4688,7 +4871,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "moark",
@@ -4780,7 +4967,11 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
     },
     {
       "id": "lightning-ai",
@@ -4870,7 +5061,158 @@
       "checkedAt": "2026-12-03",
       "sources": [
         "https://github.com/pacocartones/free-llm-api-hub"
-      ]
+      ],
+      "capabilities": {
+        "coding": "unknown",
+        "japanese": "unknown"
+      }
+    },
+    {
+      "id": "sarashina",
+      "name": "Sarashina (SB Intuitions)",
+      "vendor": "SB Intuitions",
+      "homepage": "https://sarashina.ai/",
+      "keyUrl": "https://chat.sarashina.ai/dashboard/api-keys",
+      "endpoints": {
+        "openai": "https://api.sarashina.ai/v1"
+      },
+      "capabilities": {
+        "coding": "partial",
+        "japanese": "yes"
+      },
+      "free": {
+        "type": "beta",
+        "cardRequired": false,
+        "phoneRequired": false,
+        "quota": "無償ベータ: 無料。レート制限あり（mini/translate 30RPM, nano/embedding/rerank 60RPM, guard 6RPM）。終了時期未定",
+        "models": [
+          "sarashina3.2-mini-thinking",
+          "sarashina3-mini",
+          "sarashina3-nano",
+          "sarashina3-guard",
+          "sarashina3-embedding",
+          "sarashina3-rerank",
+          "sarashina3.2-translate"
+        ]
+      },
+      "terms": {
+        "commercial": "conditional",
+        "trainsOnFreeTier": true,
+        "access": {
+          "apiAllowed": true,
+          "externalClient": "yes",
+          "proxyAllowed": "unknown",
+          "resaleAllowed": false,
+          "automationAllowed": "unknown",
+          "sensitiveData": "prohibited"
+        },
+        "toolPolicy": {
+          "mode": "any-tool",
+          "allowedTools": [],
+          "notes": "OpenAI Chat Completions部分互換。無料βでは学習利用あり。再許諾/サービス組込には事前同意が必要な場合あり。"
+        },
+        "notes": "無償ベータ。入力は学習利用される（オプトアウトは有償のみ・有償未発表）。個人情報入力禁止。日本国内居住/日本法人向け。Googleログイン。",
+        "claims": [
+          {
+            "field": "endpoints.openai",
+            "value": "https://api.sarashina.ai/v1",
+            "url": "https://docs.sarashina.ai/",
+            "quote": "https://api.sarashina.ai/v1/chat/completions"
+          },
+          {
+            "field": "terms.trainsOnFreeTier",
+            "value": true,
+            "url": "https://www.sbintuitions.co.jp/news/press/20261013_01/",
+            "quote": "無償ベータ版では、AIモデルおよびサービスの品質向上・改善を目的として、ユーザーの利用データを活用する場合があります。"
+          },
+          {
+            "field": "access.externalClient",
+            "value": "yes",
+            "url": "https://docs.sarashina.ai/",
+            "quote": "OpenAI の Chat Completions と部分的に互換性のある形式（ドキュメント記載）"
+          }
+        ],
+        "links": [
+          "https://sarashina.ai/",
+          "https://docs.sarashina.ai/",
+          "https://www.sbintuitions.co.jp/news/press/20261013_01/"
+        ]
+      },
+      "status": "verified",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "sakura-ai-engine",
+      "name": "さくらのAI Engine (Sakura Internet)",
+      "vendor": "Sakura Internet",
+      "homepage": "https://ai.sakura.ad.jp/sakura-ai/ai-engine/",
+      "keyUrl": "https://secure.sakura.ad.jp/cloud/",
+      "endpoints": {
+        "openai": "https://api.ai.sakura.ad.jp/v1",
+        "anthropic": "https://api.ai.sakura.ad.jp/v1"
+      },
+      "capabilities": {
+        "coding": "yes",
+        "japanese": "partial"
+      },
+      "free": {
+        "type": "ongoing",
+        "cardRequired": true,
+        "phoneRequired": false,
+        "quota": "基盤モデル無償プラン: チャット3,000req/月、埋め込み10,000req/月、文字起こし50req/月、TTS50req/月（超過はレート制御）。RAGは無償枠なし",
+        "models": [
+          "gpt-oss-120b",
+          "llm-jp-3.1-8x13b-instruct4",
+          "Qwen3.6-35B-A3B",
+          "gemma-4-31B-it",
+          "GLM-5.3-Flash",
+          "DeepSeek-V4.1-Flash-1017"
+        ]
+      },
+      "terms": {
+        "commercial": "yes",
+        "trainsOnFreeTier": false,
+        "access": {
+          "apiAllowed": true,
+          "externalClient": "yes",
+          "proxyAllowed": "unknown",
+          "resaleAllowed": false,
+          "automationAllowed": true,
+          "sensitiveData": "allowed"
+        },
+        "toolPolicy": {
+          "mode": "any-tool",
+          "allowedTools": [],
+          "notes": "OpenAI/Anthropic互換API。国内処理・ZDR。クレジットカード登録が必要。"
+        },
+        "notes": "国内データセンター処理、ZDR、入力データは学習に利用されない。無償プランは超過時レート制御（自動課金なし）。",
+        "claims": [
+          {
+            "field": "endpoints.openai",
+            "value": "https://api.ai.sakura.ad.jp/v1",
+            "url": "https://manual.sakura.ad.jp/cloud/ai-engine/02-howto.html",
+            "quote": "https://api.ai.sakura.ad.jp/v1/chat/completions"
+          },
+          {
+            "field": "terms.trainsOnFreeTier",
+            "value": false,
+            "url": "https://ai.sakura.ad.jp/sakura-ai/ai-engine/",
+            "quote": "入力データが学習・保存されない"
+          },
+          {
+            "field": "free.cardRequired",
+            "value": true,
+            "url": "https://manual.sakura.ad.jp/cloud/ai-engine/02-howto.html",
+            "quote": "さくらのAI Engineのご利用にはクレジットカードによるお支払いのみとなりますため、クレジットカードの登録が必要です。"
+          }
+        ],
+        "links": [
+          "https://ai.sakura.ad.jp/sakura-ai/ai-engine/",
+          "https://manual.sakura.ad.jp/cloud/ai-engine/02-howto.html"
+        ]
+      },
+      "status": "verified",
+      "checkedAt": "2026-12-03"
     }
   ],
   "harnesses": [
@@ -5801,7 +6143,7 @@
       "harness": "t3code",
       "harnessName": "T3 Code",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -5810,7 +6152,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "t3code",
@@ -6113,6 +6455,36 @@
       "status": "reported"
     },
     {
+      "harness": "t3code",
+      "harnessName": "T3 Code",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "t3code",
+      "harnessName": "T3 Code",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
+    },
+    {
       "harness": "opencode",
       "harnessName": "OpenCode",
       "provider": "google-ai-studio",
@@ -6611,7 +6983,7 @@
       "harness": "opencode",
       "harnessName": "OpenCode",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -6620,7 +6992,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "opencode",
@@ -6923,6 +7295,36 @@
       "status": "reported"
     },
     {
+      "harness": "opencode",
+      "harnessName": "OpenCode",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "opencode",
+      "harnessName": "OpenCode",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
+    },
+    {
       "harness": "claude-code",
       "harnessName": "Claude Code",
       "provider": "google-ai-studio",
@@ -7421,7 +7823,7 @@
       "harness": "claude-code",
       "harnessName": "Claude Code",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "proxy",
       "protocol": "anthropic-messages",
       "baseURL": null,
@@ -7430,7 +7832,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "claude-code",
@@ -7731,6 +8133,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "claude-code",
+      "harnessName": "Claude Code",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "proxy",
+      "protocol": "anthropic-messages",
+      "baseURL": null,
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "claude-code",
+      "harnessName": "Claude Code",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "anthropic-messages",
+      "baseURL": null,
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "codex-cli",
@@ -8231,7 +8663,7 @@
       "harness": "codex-cli",
       "harnessName": "Codex CLI",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -8240,7 +8672,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "codex-cli",
@@ -8541,6 +8973,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "codex-cli",
+      "harnessName": "Codex CLI",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "codex-cli",
+      "harnessName": "Codex CLI",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "qwen-code",
@@ -9041,7 +9503,7 @@
       "harness": "qwen-code",
       "harnessName": "Qwen Code",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -9050,7 +9512,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "qwen-code",
@@ -9351,6 +9813,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "qwen-code",
+      "harnessName": "Qwen Code",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "qwen-code",
+      "harnessName": "Qwen Code",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "aider",
@@ -9851,7 +10343,7 @@
       "harness": "aider",
       "harnessName": "Aider",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -9860,7 +10352,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "aider",
@@ -10161,6 +10653,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "aider",
+      "harnessName": "Aider",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "aider",
+      "harnessName": "Aider",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "goose",
@@ -10661,7 +11183,7 @@
       "harness": "goose",
       "harnessName": "Goose",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -10670,7 +11192,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "goose",
@@ -10971,6 +11493,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "goose",
+      "harnessName": "Goose",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "goose",
+      "harnessName": "Goose",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "pi",
@@ -11471,7 +12023,7 @@
       "harness": "pi",
       "harnessName": "Pi",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -11480,7 +12032,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "pi",
@@ -11781,6 +12333,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "pi",
+      "harnessName": "Pi",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "pi",
+      "harnessName": "Pi",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "openhands",
@@ -12281,7 +12863,7 @@
       "harness": "openhands",
       "harnessName": "OpenHands",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -12290,7 +12872,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "openhands",
@@ -12591,6 +13173,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "openhands",
+      "harnessName": "OpenHands",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "openhands",
+      "harnessName": "OpenHands",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "crush",
@@ -13091,7 +13703,7 @@
       "harness": "crush",
       "harnessName": "Crush",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -13100,7 +13712,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "crush",
@@ -13401,6 +14013,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "crush",
+      "harnessName": "Crush",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "crush",
+      "harnessName": "Crush",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "cursor",
@@ -13901,7 +14543,7 @@
       "harness": "cursor",
       "harnessName": "Cursor",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -13910,7 +14552,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "cursor",
@@ -14211,6 +14853,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "cursor",
+      "harnessName": "Cursor",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "cursor",
+      "harnessName": "Cursor",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "zed",
@@ -14711,7 +15383,7 @@
       "harness": "zed",
       "harnessName": "Zed",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -14720,7 +15392,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "zed",
@@ -15021,6 +15693,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "zed",
+      "harnessName": "Zed",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "zed",
+      "harnessName": "Zed",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "void",
@@ -15521,7 +16223,7 @@
       "harness": "void",
       "harnessName": "Void",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -15530,7 +16232,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "void",
@@ -15831,6 +16533,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "void",
+      "harnessName": "Void",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "void",
+      "harnessName": "Void",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "windsurf",
@@ -16331,7 +17063,7 @@
       "harness": "windsurf",
       "harnessName": "Windsurf",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -16340,7 +17072,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "windsurf",
@@ -16641,6 +17373,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "windsurf",
+      "harnessName": "Windsurf",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "windsurf",
+      "harnessName": "Windsurf",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "cline",
@@ -17141,7 +17903,7 @@
       "harness": "cline",
       "harnessName": "Cline",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -17150,7 +17912,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "cline",
@@ -17451,6 +18213,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "cline",
+      "harnessName": "Cline",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "cline",
+      "harnessName": "Cline",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "roo-code",
@@ -17951,7 +18743,7 @@
       "harness": "roo-code",
       "harnessName": "Roo Code",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -17960,7 +18752,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "roo-code",
@@ -18261,6 +19053,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "roo-code",
+      "harnessName": "Roo Code",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "roo-code",
+      "harnessName": "Roo Code",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "continue",
@@ -18761,7 +19583,7 @@
       "harness": "continue",
       "harnessName": "Continue",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -18770,7 +19592,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "continue",
@@ -19071,6 +19893,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "continue",
+      "harnessName": "Continue",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "continue",
+      "harnessName": "Continue",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "copilot-vscode",
@@ -19571,7 +20423,7 @@
       "harness": "copilot-vscode",
       "harnessName": "GitHub Copilot (VS Code)",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -19580,7 +20432,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "copilot-vscode",
@@ -19881,6 +20733,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "copilot-vscode",
+      "harnessName": "GitHub Copilot (VS Code)",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "copilot-vscode",
+      "harnessName": "GitHub Copilot (VS Code)",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "litellm",
@@ -20381,7 +21263,7 @@
       "harness": "litellm",
       "harnessName": "LiteLLM",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -20390,7 +21272,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "litellm",
@@ -20691,6 +21573,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "litellm",
+      "harnessName": "LiteLLM",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "litellm",
+      "harnessName": "LiteLLM",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "one-api",
@@ -21191,7 +22103,7 @@
       "harness": "one-api",
       "harnessName": "One API",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -21200,7 +22112,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "one-api",
@@ -21501,6 +22413,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "one-api",
+      "harnessName": "One API",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "one-api",
+      "harnessName": "One API",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "new-api",
@@ -22001,7 +22943,7 @@
       "harness": "new-api",
       "harnessName": "New API",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -22010,7 +22952,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "new-api",
@@ -22311,6 +23253,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "new-api",
+      "harnessName": "New API",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "new-api",
+      "harnessName": "New API",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "portkey",
@@ -22811,7 +23783,7 @@
       "harness": "portkey",
       "harnessName": "Portkey",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -22820,7 +23792,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "portkey",
@@ -23121,6 +24093,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "portkey",
+      "harnessName": "Portkey",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "portkey",
+      "harnessName": "Portkey",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "freellmapi",
@@ -23621,7 +24623,7 @@
       "harness": "freellmapi",
       "harnessName": "FreeLLMAPI",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -23630,7 +24632,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "freellmapi",
@@ -23931,6 +24933,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "freellmapi",
+      "harnessName": "FreeLLMAPI",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "freellmapi",
+      "harnessName": "FreeLLMAPI",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     },
     {
       "harness": "freellmpool",
@@ -24431,7 +25463,7 @@
       "harness": "freellmpool",
       "harnessName": "freellmpool",
       "provider": "plamo",
-      "providerName": "PLaMo API",
+      "providerName": "PLaMo API (Preferred Networks)",
       "support": "direct",
       "protocol": "openai-chat",
       "baseURL": "https://api.platform.preferredai.jp/v1",
@@ -24440,7 +25472,7 @@
       "phoneRequired": false,
       "commercial": "conditional",
       "trainsOnFreeTier": true,
-      "status": "reported"
+      "status": "verified"
     },
     {
       "harness": "freellmpool",
@@ -24741,6 +25773,36 @@
       "commercial": "unknown",
       "trainsOnFreeTier": "unknown",
       "status": "reported"
+    },
+    {
+      "harness": "freellmpool",
+      "harnessName": "freellmpool",
+      "provider": "sarashina",
+      "providerName": "Sarashina (SB Intuitions)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.sarashina.ai/v1",
+      "free": "beta",
+      "cardRequired": false,
+      "phoneRequired": false,
+      "commercial": "conditional",
+      "trainsOnFreeTier": true,
+      "status": "verified"
+    },
+    {
+      "harness": "freellmpool",
+      "harnessName": "freellmpool",
+      "provider": "sakura-ai-engine",
+      "providerName": "さくらのAI Engine (Sakura Internet)",
+      "support": "direct",
+      "protocol": "openai-chat",
+      "baseURL": "https://api.ai.sakura.ad.jp/v1",
+      "free": "ongoing",
+      "cardRequired": true,
+      "phoneRequired": false,
+      "commercial": "yes",
+      "trainsOnFreeTier": false,
+      "status": "verified"
     }
   ]
 }

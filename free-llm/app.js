@@ -110,6 +110,7 @@ const DEFAULTS = {
   phone: true,
   noTraining: false,
   ongoingOnly: true,
+  coding: false,
   query: '',
 };
 
@@ -128,6 +129,7 @@ const state = {
   phone: DEFAULTS.phone,
   noTraining: DEFAULTS.noTraining,
   ongoingOnly: DEFAULTS.ongoingOnly,
+  coding: DEFAULTS.coding,
   query: DEFAULTS.query,
   filtered: [],
   lastFocus: null,
@@ -415,6 +417,7 @@ function init() {
   els.phone = document.getElementById('f-phone');
   els.training = document.getElementById('f-training');
   els.ongoing = document.getElementById('f-ongoing');
+  els.coding = document.getElementById('f-coding');
   els.count = document.getElementById('result-count');
   els.list = document.getElementById('llm-list');
   els.updated = document.getElementById('llm-updated');
@@ -468,6 +471,10 @@ function init() {
     state.ongoingOnly = event.target.checked;
     render();
   });
+  els.coding.addEventListener('change', (event) => {
+    state.coding = event.target.checked;
+    render();
+  });
   els.reset.addEventListener('click', resetFilters);
 
   els.modal.addEventListener('click', (event) => {
@@ -504,6 +511,7 @@ function syncControls() {
   els.phone.checked = state.phone;
   els.training.checked = state.noTraining;
   els.ongoing.checked = state.ongoingOnly;
+  els.coding.checked = state.coding;
   els.query.value = state.query;
 }
 
@@ -517,6 +525,7 @@ function resetFilters() {
   state.phone = DEFAULTS.phone;
   state.noTraining = DEFAULTS.noTraining;
   state.ongoingOnly = DEFAULTS.ongoingOnly;
+  state.coding = DEFAULTS.coding;
   state.query = DEFAULTS.query;
   syncControls();
   render();
@@ -669,6 +678,7 @@ function updateFilterSummary() {
   if (state.proxy) active++;
   if (state.automation) active++;
   if (state.includeUnknown) active++;
+  if (state.coding) active++;
   summary.textContent = active > 0 ? `条件で絞り込む / Filters（${active}）` : '条件で絞り込む / Filters';
 }
 
@@ -755,6 +765,12 @@ function filterRows() {
     if (state.phone && row.phoneRequired) continue;
     if (state.noTraining && row.trainsOnFreeTier) continue;
     if (state.ongoingOnly && row.free !== 'ongoing') continue;
+    if (state.coding) {
+      const cv = provider?.capabilities?.coding ?? 'unknown';
+      if (cv === 'no') continue;
+      if (cv === 'unknown' && !state.includeUnknown) continue;
+      // 'yes' or 'partial' pass
+    }
 
     if (query) {
       const haystack = [
@@ -903,7 +919,13 @@ function createCard(row, index) {
           : '不要 / Not required'
         : UNKNOWN.label,
       phoneKnown && !row.phoneRequired ? 'good' : 'muted'
-    )
+    ),
+    (() => {
+      const cv = provider?.capabilities?.coding ?? 'unknown';
+      const map = { yes: ['向き / Yes', 'good'], partial: ['一部 / Partial', 'warn'], no: ['不向き / No', 'muted'], unknown: [UNKNOWN.label, 'muted'] };
+      const [label, tone] = map[cv] || map.unknown;
+      return metaItem('コーディング / Coding', label, tone);
+    })()
   );
 
   const footer = el('span', 'llm-card-more', '詳細を見る / Details →');
