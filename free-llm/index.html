@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>無料LLM API 対応表 | nurupoga</title>
+  <meta name="description" content="T3 Code・OpenCode・Claude Code などのハーネスで使える無料LLM APIを、無料枠の種類・商用可否・学習利用の有無つきで比較できる一覧です。">
+  <link rel="canonical" href="https://nurupoga.net/free-llm/">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/free-llm/styles.css">
+</head>
+<body class="free-llm-page">
+  <a class="llm-skip-link" href="#main">本文へ移動 / Skip to content</a>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="/" class="header-logo">nurupoga</a>
+      <nav aria-label="メインナビゲーション"><ul class="header-nav">
+        <li><a href="/#works">制作実績</a></li>
+        <li><a href="/#contact">お問い合わせ</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main id="main" class="llm-main">
+    <section class="llm-intro" aria-labelledby="page-title">
+      <span class="hero-label">Free LLM API / Matrix</span>
+      <h1 id="page-title">無料LLMを、<br>使えるツールから探す。</h1>
+      <p class="llm-lead">
+        T3 Code・OpenCode・Claude Code などのハーネスで使える無料LLM APIを、
+        無料枠の種類・商用可否・学習利用の有無つきで比較できます。
+        行を選ぶと接続先 URL と設定例を確認できます。
+      </p>
+      <p class="llm-updated">最終更新 / Last updated: <time id="llm-updated">—</time></p>
+    </section>
+
+    <section class="llm-filters" aria-labelledby="filter-title">
+      <h2 id="filter-title" class="llm-visually-hidden">フィルタ / Filters</h2>
+
+      <div class="llm-filter-grid">
+        <div class="llm-field">
+          <label for="f-harness">使い方 / How to use</label>
+          <select id="f-harness">
+            <option value="">読み込み中… / Loading…</option>
+          </select>
+        </div>
+
+        <div class="llm-field">
+          <label for="f-purpose">用途 / Use case</label>
+          <select id="f-purpose">
+            <option value="personal">個人 / Personal</option>
+            <option value="business">業務 / Business</option>
+          </select>
+        </div>
+
+        <div class="llm-field llm-field--search">
+          <label for="f-query">検索 / Search</label>
+          <input id="f-query" type="search" placeholder="プロバイダ名・モデル名 / Provider or model" autocomplete="off" spellcheck="false">
+          <p class="llm-hint">「/」キーで検索に移動 / Press “/” to search</p>
+        </div>
+      </div>
+
+      <details class="llm-advanced" id="filters-toggle">
+        <summary>条件で絞り込む / Filters</summary>
+        <div class="llm-advanced-body">
+          <fieldset class="llm-checks">
+            <legend>無料枠・手軽さ / Free tier</legend>
+            <label class="llm-check"><input type="checkbox" id="f-ongoing" checked> 恒久のみ / Ongoing only</label>
+            <label class="llm-check"><input type="checkbox" id="f-card" checked> カード不要 / No card</label>
+            <label class="llm-check"><input type="checkbox" id="f-phone" checked> 電話認証不要 / No phone</label>
+            <label class="llm-check"><input type="checkbox" id="f-training"> 学習利用なし / No training</label>
+          </fieldset>
+
+          <fieldset class="llm-checks llm-checks--access">
+            <legend>規約・接続条件 / Terms & access</legend>
+            <label class="llm-check"><input type="checkbox" id="f-external" checked> 外部クライアントOK / External client</label>
+            <label class="llm-check"><input type="checkbox" id="f-proxy"> プロキシ中継OK（規約） / Proxy relay allowed</label>
+            <label class="llm-check"><input type="checkbox" id="f-automation" checked> 自動化OK / Automation</label>
+            <label class="llm-check llm-check--unknown"><input type="checkbox" id="f-include-unknown"> 未確認を含める / Include unverified</label>
+          </fieldset>
+          <p class="llm-checks-note">
+            「未確認を含める」がOFFのとき、根拠（claims）が未登録の項目は除外されます。
+          </p>
+        </div>
+      </details>
+
+      <div class="llm-filter-foot">
+        <p id="result-count" class="llm-count" aria-live="polite">読み込み中… / Loading…</p>
+        <button type="button" id="reset-filters" class="llm-reset">リセット / Reset</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="list-title">
+      <h2 id="list-title" class="llm-visually-hidden">一覧 / List</h2>
+      <div id="llm-list" class="llm-list">
+        <p class="llm-loading">データを読み込んでいます… / Loading data…</p>
+      </div>
+    </section>
+
+    <p class="llm-disclaimer">
+      無料枠と規約は変更されます。最新は各社公式を確認してください。<br>
+      <span lang="en">Free tiers and terms change. Always check each provider’s official documentation.</span>
+    </p>
+    <p class="llm-source">
+      データ出典 / Data: free-llm-matrix（CC-BY-4.0）・
+      <a href="https://github.com/nurupoga/free-llm-matrix" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </p>
+  </main>
+
+  <footer class="footer">&copy; nurupoga · <a href="/">トップページ</a></footer>
+
+  <div class="llm-modal" id="detail-modal" hidden>
+    <div class="llm-modal-backdrop" data-close></div>
+    <div class="llm-modal-panel" role="dialog" aria-modal="true" aria-labelledby="detail-title" tabindex="-1">
+      <button type="button" class="llm-modal-close" aria-label="閉じる / Close" data-close>&times;</button>
+      <div id="detail-content"></div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
